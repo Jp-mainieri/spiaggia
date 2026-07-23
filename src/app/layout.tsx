@@ -1,8 +1,9 @@
 import "./globals.css";
 import { Inter } from "next/font/google";
 import { cn } from "@/lib/utils";
+import { selina, neueHaasGrotesk } from "@/lib/fonts";
 
-const inter = Inter({subsets:['latin'],variable:'--font-sans'});
+const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
 export const metadata = {
   title: "Meu App",
@@ -15,8 +16,16 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="pt-BR" className={cn("font-sans", inter.variable)}>
-      <body>{children}</body>
+    <html
+      lang="pt-BR"
+      className={cn(
+        "font-sans",
+        inter.variable,
+        selina.variable,
+        neueHaasGrotesk.variable
+      )}
+    >
+      <body className="bg-[#002d55]">{children}</body>
     </html>
   );
 }
