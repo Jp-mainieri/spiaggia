@@ -5,7 +5,7 @@ export default function HeroSection() {
   return (
     <section
       id="hero-section"
-      className="bg-[url(/images/vista3-pp.jpeg)] bg-cover bg-fixed w-full h-[120vh] font-neue-haas font-medium"
+      className="bg-[url(/images/vista3-pp.jpeg)] bg-center bg-cover bg-fixed w-full h-[120vh] font-neue-haas font-medium"
     >
       <div className="sticky top-0 backdrop-brightness-70 w-full h-screen px-16 text-white">
         <div className="flex flex-col justify-center items-center pt-50 pb-20 w-full h-screen">
