@@ -6,7 +6,7 @@ export default function Testimonial_Section() {
   return (
     <div className="h-screen">
       <section
-        className="h-2/5 w-full bg-[#f5f1e4]
+        className="h-2/5 w-full bg-[#ffffff]
       flex justify-center items-center"
       >
         <article className="flex justify-between items-center">
@@ -17,6 +17,7 @@ export default function Testimonial_Section() {
                 alt=""
                 width={100}
                 height={50}
+                style={{ height: "auto", width: "auto" }}
                 className="transform scale-x-[-1]"
               ></Image>
               <h1 className="text-9xl p-6 font-medium font-neue-haas text-center">
@@ -26,7 +27,8 @@ export default function Testimonial_Section() {
                 src={"/images/rating-ornament.png"}
                 alt=""
                 width={100}
-                height={50}
+                height={10}
+                style={{ height: "auto", width: "auto" }}
               ></Image>
             </div>
             <h2 className="font-neue-haas text-center text-2xl">
@@ -36,7 +38,7 @@ export default function Testimonial_Section() {
           </div>
         </article>
       </section>
-      <section className="bg-[url(/images/pool-pp.jpeg)] bg-cover bg-center w-full h-3/5">
+      <section className="bg-[url(/images/grass-beach.jpg)] bg-cover bg-fixed bg-position-[0px_100px] w-full h-3/5">
         <AnimatedTestimonials></AnimatedTestimonials>
       </section>
     </div>

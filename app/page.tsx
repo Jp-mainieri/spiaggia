@@ -3,7 +3,7 @@ import TestimonialSection from "./testimonial_section.tsx/Testimonial_Section";
 
 export default function Home() {
   return (
-    <main>
+    <main className="scroll-smooth">
       <HeroSection></HeroSection>
       <TestimonialSection></TestimonialSection>
     </main>

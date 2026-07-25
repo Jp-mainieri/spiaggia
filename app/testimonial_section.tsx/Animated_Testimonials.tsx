@@ -7,7 +7,7 @@ import { Rating } from "./Rate_Component";
 
 const ratings: Rating[] = [
   {
-    avatar: "/images/avatars/3d6b406b-5422-40f3-b4e7-791825c67a08.jpeg.avif",
+    avatar: "/images/avatars/3d6b406b-5422-40f3-b4e7-791825c67a08.avif",
     name: "Bruno",
     stars: 5,
     message:
@@ -15,7 +15,7 @@ const ratings: Rating[] = [
     period: "dezembro de 2025",
   },
   {
-    avatar: "/images/avatars/f31ae45e-3f55-42b5-9a7a-9edbd04aa7d2.jpg.avif",
+    avatar: "/images/avatars/f31ae45e-3f55-42b5-9a7a-9edbd04aa7d2.avif",
     name: "Pedro Henrique",
     stars: 5,
     message:
@@ -23,7 +23,7 @@ const ratings: Rating[] = [
     period: "dezembro de 2025",
   },
   {
-    avatar: "/images/avatars/ff2ef70f-b9a3-42e2-9b5a-39e8e1bef905.jpg.avif",
+    avatar: "/images/avatars/ff2ef70f-b9a3-42e2-9b5a-39e8e1bef905.avif",
     name: "Jaqueline",
     stars: 5,
     message:
@@ -31,7 +31,7 @@ const ratings: Rating[] = [
     period: "dezembro de 2023",
   },
   {
-    avatar: "/images/avatars/c905d92b-3cbb-45be-bdc8-acb01dd28f9a.jpg.avif",
+    avatar: "/images/avatars/c905d92b-3cbb-45be-bdc8-acb01dd28f9a.avif",
     name: "Leonardo Cezar",
     stars: 5,
     message:
@@ -39,7 +39,7 @@ const ratings: Rating[] = [
     period: "abril de 2025",
   },
   {
-    avatar: "/images/avatars/2b7bfc8f-d56d-48ff-a8ab-c7ccd8555bbd.jpg.avif",
+    avatar: "/images/avatars/2b7bfc8f-d56d-48ff-a8ab-c7ccd8555bbd.avif",
     name: "Bettine",
     stars: 5,
     message: "Tudo bem, foi tudo ótimo e facil.",

@@ -1,6 +1,6 @@
 import { Avatar, AvatarImage } from "@/components/ui/avatar";
-import { CardContent } from "@/src/ui/card";
-import { GlassCard } from "@/src/ui/glasscn/glass-card";
+import { Card, CardContent } from "@/components/ui/card";
+import { GlassCard } from "@/components/ui/glasscn/glass-card";
 import { Star } from "lucide-react";
 
 export interface Rating {
@@ -18,8 +18,8 @@ interface RatingProps {
 
 export default function RateComponent({ rating, className }: RatingProps) {
   return (
-    <GlassCard className={`${className}`} glassVariant="liquid">
-      <CardContent>
+    <Card className={`${className}`}>
+      <CardContent className="">
         <div className="flex gap-5">
           <Avatar size="lg">
             <AvatarImage
@@ -39,8 +39,8 @@ export default function RateComponent({ rating, className }: RatingProps) {
                 <Star size={9} fill="#"></Star>
                 <Star size={9} fill="#"></Star>
               </div>
-              <p className="text-xs text-mist-600 font-neue-haas">•</p>
-              <p className="text-xs text-mist-600 font-neue-haas">
+              <p className="text-xs text-black font-neue-haas">•</p>
+              <p className="text-xs text-mist-800 font-neue-haas">
                 {rating.period}
               </p>
             </div>
@@ -48,6 +48,6 @@ export default function RateComponent({ rating, className }: RatingProps) {
         </div>
         <p className="font-neue-haas font-me mt-2">{rating.message}</p>
       </CardContent>
-    </GlassCard>
+    </Card>
   );
 }
