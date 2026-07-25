@@ -17,7 +17,7 @@ interface RatingProps {
 
 export default function RateComponent({ rating, className }: RatingProps) {
   return (
-    <Card className={`${className}`}>
+    <Card className={`${className} shadow-2xl`}>
       <CardContent className="">
         <div className="flex gap-5">
           <Avatar size="lg">

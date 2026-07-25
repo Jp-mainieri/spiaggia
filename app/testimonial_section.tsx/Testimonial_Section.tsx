@@ -36,7 +36,7 @@ export default function Testimonial_Section() {
           </div>
         </article>
       </section>
-      <section className="bg-[url(/images/grass-beach.jpg)] bg-cover bg-fixed w-full h-3/5">
+      <section className="bg-[url(/images/vista2-pp.jpg)] bg-top bg-cover bg-fixed w-full h-3/5">
         <AnimatedTestimonials></AnimatedTestimonials>
       </section>
     </div>
