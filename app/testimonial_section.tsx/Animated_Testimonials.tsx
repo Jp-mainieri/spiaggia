@@ -63,7 +63,7 @@ const cardVariants = {
 export default function AnimatedTestimonials() {
   return (
     <motion.div
-      className="backdrop-blur-[2px] backdrop-brightness-80 w-full h-full grid grid-cols-4 grid-rows-2 p-16 gap-5"
+      className="backdrop-blur-xs w-full h-full grid grid-cols-4 grid-rows-2 p-16 gap-5"
       variants={containerVariants}
       initial="hidden"
       whileInView="visible"

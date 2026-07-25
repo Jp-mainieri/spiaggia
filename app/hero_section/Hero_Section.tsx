@@ -3,21 +3,26 @@ import GlassNavbar from "../glass_navbar/Glass_navbar";
 
 export default function HeroSection() {
   return (
-    <section className="bg-[url(/images/vista2-pp.jpg)] bg-cover bg-top bg-fixed w-full h-screen font-neue-haas font-medium">
-      <div className=" backdrop-brightness-65 backdrop-blur-[1px] w-full h-screen px-16 text-white">
-        <div className="flex flex-col justify-end pb-30 w-full h-screen">
-          <div className="flex flex-row">
+    <section
+      id="hero-section"
+      className="bg-[url(/images/vista3-pp.jpeg)] bg-cover bg-fixed w-full h-[120vh] font-neue-haas font-medium"
+    >
+      <div className="sticky top-0 backdrop-brightness-70 w-full h-screen px-16 text-white">
+        <div className="flex flex-col justify-center items-center pt-50 pb-20 w-full h-screen">
+          <div className="flex flex-col w-full h-full justify-between items-center">
             <div>
-              <h1 className={` text-7xl w-2/3 font-selina`}>
+              <h1
+                className={` text-6xl font-selina text-shadow-lg text-center`}
+              >
                 Tranquilidade, praia e natureza para relaxar
               </h1>
             </div>
-            <div className="flex flex-col gap-6 pr-20 justify-end items-start">
-              <p className="w-65">
+            <div className="flex flex-col gap-2 justify-end items-start">
+              <p className="w-65 text-shadow-lg text-justify">
                 Paraíso calmo e isolado no meio da natureza com uma vista
                 inesquecível
               </p>
-              <Button className="bg-white text-black hover:bg-white/80 w-fit">
+              <Button className="bg-white text-black hover:bg-white/80 w-full">
                 Reserve sua estadia
               </Button>
             </div>

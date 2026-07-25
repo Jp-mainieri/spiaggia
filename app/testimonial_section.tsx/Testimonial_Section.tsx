@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export default function Testimonial_Section() {
   return (
-    <div className="h-screen">
+    <div id="testimonial-section" className="h-screen">
       <section
         className="h-2/5 w-full bg-[#ffffff]
       flex justify-center items-center"
@@ -30,7 +30,7 @@ export default function Testimonial_Section() {
               ></Image>
             </div>
             <h2 className="font-selina text-center text-5xl">
-              Preferido dos hóspedes no{" "}
+              Preferido no{" "}
               <span className="text-[#FF385C] font-bold uppercase">airbnb</span>
             </h2>
           </div>
