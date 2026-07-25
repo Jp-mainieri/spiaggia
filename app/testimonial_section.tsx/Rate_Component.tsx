@@ -1,6 +1,5 @@
 import { Avatar, AvatarImage } from "@/components/ui/avatar";
 import { Card, CardContent } from "@/components/ui/card";
-import { GlassCard } from "@/components/ui/glasscn/glass-card";
 import { Star } from "lucide-react";
 
 export interface Rating {

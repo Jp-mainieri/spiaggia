@@ -17,7 +17,6 @@ export default function Testimonial_Section() {
                 alt=""
                 width={100}
                 height={50}
-                style={{ height: "auto", width: "auto" }}
                 className="transform scale-x-[-1]"
               ></Image>
               <h1 className="text-9xl p-6 font-medium font-neue-haas text-center">
@@ -28,17 +27,16 @@ export default function Testimonial_Section() {
                 alt=""
                 width={100}
                 height={10}
-                style={{ height: "auto", width: "auto" }}
               ></Image>
             </div>
-            <h2 className="font-neue-haas text-center text-2xl">
+            <h2 className="font-selina text-center text-5xl">
               Preferido dos hóspedes no{" "}
               <span className="text-[#FF385C] font-bold uppercase">airbnb</span>
             </h2>
           </div>
         </article>
       </section>
-      <section className="bg-[url(/images/grass-beach.jpg)] bg-cover bg-fixed bg-position-[0px_100px] w-full h-3/5">
+      <section className="bg-[url(/images/grass-beach.jpg)] bg-cover bg-fixed w-full h-3/5">
         <AnimatedTestimonials></AnimatedTestimonials>
       </section>
     </div>
